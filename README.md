@@ -9,4 +9,4 @@ PPgEEC - UFRN
 
 Resolução da lista de exercícios 4 da disciplina ANSM 2026
 
-Link vídeo: LINK
+Link vídeo: https://youtu.be/NctWJ2jmkcc
